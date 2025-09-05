@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para Meu Bem 💕</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom right, #fbcfe8, #ffe4e6, #fed7aa);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      min-height: 100vh;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      color: #be123c;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+    }
+
+    header p {
+      font-size: 1.2rem;
+      color: #fb7185;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 15px;
+      width: 100%;
+      max-width: 900px;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    @media(min-width: 600px) {
+      .gallery {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media(min-width: 900px) {
+      .gallery {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .mensagem {
+      margin-top: 30px;
+      background: rgba(255, 255, 255, 0.6);
+      backdrop-filter: blur(5px);
+      padding: 20px;
+      border-radius: 15px;
+      max-width: 600px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .mensagem h2 {
+      color: #be123c;
+      margin-bottom: 10px;
+    }
+
+    .mensagem p {
+      color: #9f1239;
+      font-size: 1.1rem;
+    }
+
+    footer {
+      margin-top: 20px;
+      font-size: 0.9rem;
+      color: #fb7185;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Para você Letícia 💕</h1>
+    <p>Porque tu és tão doce quanto chocolate 🍫</p>
+  </header>
+
+  <section class="gallery">
+    <img src="img/ft1.jpeg" alt="Letícia">
+    <img src="img/ft2.jpeg" alt="Letícia">
+    <img src="img/ft3.jpeg" alt="Letícia">
+  </section>
+
+  <section class="mensagem">
+    <h2>Você é como a lua ✨</h2>
+    <p>Sempre que vejo a lua, me lembro de você.
+        Linda, tem suas fases, e mesmo em meio a tanta escuridão
+        você brilha explendosamente 💖</p>
+
+    <p>Obrigado por se a melhor parte do meu dia, te amo muito, sempre pode contar comigo para oque precisar.💖</p>
+  </section>
+
+  <footer>
+    Feito com carinho por Rafael💌 
+  </footer>
+
+  <script>
+    // Exemplo: animação suave ao carregar imagens
+    document.querySelectorAll('.gallery img').forEach(img => {
+      img.style.opacity = 0;
+      img.onload = () => {
+        img.style.transition = 'opacity 1s';
+        img.style.opacity = 1;
+      };
+    });
+  </script>
+</body>
+</html>
